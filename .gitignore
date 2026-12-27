@@ -1,0 +1,20 @@
+# LaTeX 编译产物
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.xdv
+*.fdb_latexmk
+*.synctex*
+missfont.log
+
+# 只提交示例 PDF，避免误传个人简历
+*.pdf
+!whu.pdf
+
+# 自备字体通常有版权，不要提交
+fonts/*
+!fonts/.gitkeep
+
+.DS_Store

@@ -1,0 +1,97 @@
+% !TEX program = xelatex
+% =============================================================================
+% whu-cv-latex-template 中文简历模板（内容均为占位示例，请替换成自己的信息）
+%
+% 编译：xelatex whu.tex
+% 样式在 whu.cls 中，平时只需修改本文件。
+% 正文里的特殊字符要加反斜杠：\%  \_  \&  \#（\email 里的下划线不用加）
+% =============================================================================
+\documentclass[11pt]{whu}
+
+% 改颜色：取消下面两行的注释，修改 RGB 数值即可，例如 0,0,0 是黑色
+%   sectioncolor：大小标题和横线，默认 46,116,181
+%   linkcolor：电话、邮箱和主页，默认 0,112,192
+% \definecolor{sectioncolor}{RGB}{0,0,0}
+% \definecolor{linkcolor}{RGB}{0,0,0}
+
+\begin{document}
+
+% ── 个人信息 ──────────────────────────────────────────────
+% 三个参数依次是：头像路径（留空 {} 则不放头像）、姓名、信息表
+% 信息表每行三列，用 & 分隔、\\ 换行；较长的内容放第三列，不需要的行直接删掉
+\resumeheader{assets/profile-photo.png}{姓名}{
+    \info{出生年月}{20XX.XX} & \info{电话}{\phone{1XX-XXXX-XXXX}} & \info{邮箱}{\email{your_name@example.com}} \\
+    \info{到岗时间}{一周内} & \info{实习时长}{6 个月以上} & \info{求职意向}{XX 算法工程师} \\
+    \info{每周出勤}{5 天} & \info{所在城市}{XX 市} & \info{主页}{\href{https://example.com}{example.com}} \\
+}
+
+% ── 教育背景 ──────────────────────────────────────────────
+% 每行依次是：学校 & 专业 · 学历 & 时间 \\
+% \edunote 用来补充 GPA、排名、课程等，不需要就删掉
+\section{教育背景}
+\begin{education}
+    示例大学（985） & 示例专业 · 硕士 & 20XX.09 -- 20XX.06（预计） \\
+    \edunote{\textbf{GPA：}X.XX/4.0（前 X\%）\quad \textbf{主修课程：}课程一、课程二、课程三、课程四}
+    示例大学（211） & 示例专业 · 本科 & 20XX.09 -- 20XX.06 \\
+    \edunote{\textbf{GPA：}X.XX/4.0（前 X\%）\quad \textbf{主修课程：}课程一、课程二、课程三、课程四}
+\end{education}
+
+% ── 实习与项目 ────────────────────────────────────────────
+% compact 环境会用小一号字和单倍行距；内容不多时可以删掉它的首尾两行
+\begin{compact}
+
+\section{实习经历}
+
+\entry{示例科技有限公司｜XX 实习生}{20XX.07 -- 20XX.09}
+\begin{itemize}
+    \item \textbf{工作内容一：}先写负责的模块和要解决的问题，再写采用的方法，最后给出可以核对的结果，
+          例如将单次处理耗时由 \textbf{XX 分钟降至 XX 分钟}。
+    \item \textbf{工作内容二：}一条只讲一件事，尽量控制在两行以内。数字、工具名和关键结论可以加粗，
+          其余保持常规字重。
+\end{itemize}
+
+\section{项目经历}
+
+\entry{示例项目一｜用一句话概括项目做什么}{20XX.03 -- 20XX.06}
+\subhead{项目背景}针对 XX 场景中的 XX 问题，搭建 XX 系统，目标是 XX。背景写一到两行即可，
+让读者先明白为什么要做这件事，以及它和目标岗位的关系。
+\subhead{项目内容}
+\begin{itemize}
+    \item \textbf{数据准备：}从 XX 来源收集 \textbf{XX 条}数据，完成去重、清洗与标注，
+          按 XX 方式划分训练集和测试集并检查重叠。
+    \item \textbf{方案实现：}基于 XX 框架实现 XX 模块。写清与常规做法相比改了什么、为什么这样改，
+          以及自己负责哪部分。
+    \item \textbf{实验评测：}设置 \textbf{X 组对照}，用 XX 指标比较不同方案，
+          并逐条分析失败样例，定位主要的误差来源。
+\end{itemize}
+\subhead{项目成果}XX 指标由 \textbf{XX\% 提升至 XX\%}，XX 耗时由 \textbf{XX 秒降至 XX 秒}。
+成果要与上面的工作内容对应，只写面试时能讲清楚来源的数字。
+
+\entry{示例项目二｜用一句话概括项目做什么}{20XX.09 -- 20XX.12}
+\subhead{项目背景}面向 XX 用户的 XX 需求，设计并实现 XX 工具，解决原有流程中 XX 环节效率低、
+结果难以复现的问题。
+\subhead{项目内容}
+\begin{itemize}
+    \item \textbf{系统设计：}将流程拆分为 XX、XX 和 XX 三个模块，统一输入输出格式，
+          通过 XX 接口对外提供服务。
+    \item \textbf{功能开发：}独立完成 XX 模块，处理重复提交、超时和异常输入等情况，
+          补充 \textbf{XX 个}测试用例。
+    \item \textbf{反馈迭代：}收集 XX 名用户的意见，按影响范围排定优先级，完成 \textbf{X 轮}迭代。
+\end{itemize}
+\subhead{项目成果}工具已在 XX 场景中使用，累计处理 \textbf{XX 条}记录，
+相比人工处理节省约 \textbf{XX\%} 的时间。
+
+\end{compact}
+
+% ── 技能与荣誉 ────────────────────────────────────────────
+\section{专业技能}
+\skill{编程语言}{熟练使用 Python 和 SQL，了解 C++。}
+\skill{框架与工具}{熟悉 PyTorch、pandas、Git、Docker 和 Linux 常用命令。}
+\skill{语言能力}{CET-6（XXX 分），能够阅读英文文献和技术文档。}
+
+\section{荣誉证书}
+\skill{竞赛获奖}{XX 竞赛省级一等奖（20XX）、XX 大赛校级二等奖（20XX）。}
+\skill{奖学金}{XX 奖学金（20XX、20XX），优秀学生（20XX）。}
+\skill{资格证书}{XX 资格证书（20XX）、计算机等级考试二级（20XX）。}
+
+\end{document}
